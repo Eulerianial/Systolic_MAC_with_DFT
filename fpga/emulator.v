@@ -169,7 +169,7 @@ assign tdo          = uio_out[6];
 assign res_v        = uio_out[7];
 assign res          = uo_out;
 
-tt_um_essen m_top(
+tt_gf_systolic_array_with_dft m_top(
 	.ui_in(ui_in),
 	.uo_out(uo_out),
 	.uio_in(uio_in),
