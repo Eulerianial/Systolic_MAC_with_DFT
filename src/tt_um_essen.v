@@ -1,7 +1,8 @@
 `timescale 1ns / 1ps
 `default_nettype none 
 
-module tt_um_essen(
+// Top module name change for submission for tiny-tapeout
+module tt_gf_systolic_array_with_dft (  
 	input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire [7:0] uio_in,   // IOs: Input path
